@@ -23,7 +23,7 @@ jsonschema==4.26.0
 jsonschema-specifications==2025.9.1
 langchain==1.5.2
 langchain-core==1.8.5
-langchain-groq==1.2.1
+langchain-openai==1.8.5
 langchain-protocol==0.0.22
 langgraph==1.2.25
 langgraph-checkpoint==4.3.2
