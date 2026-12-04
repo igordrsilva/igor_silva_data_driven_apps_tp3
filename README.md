@@ -85,8 +85,8 @@ Para validar o comportamento do agente, foram executados os seguintes cenários 
 
 ### 2. Clonar o Repositório
 ```bash
-git clone [https://github.com/seu-usuario/biblioteca-virtual-agente.git](https://github.com/seu-usuario/biblioteca-virtual-agente.git)
-cd biblioteca-virtual-agente
+git clone [https://github.com/igordrsilva/igor_silva_data_driven_apps_tp3](https://github.com/igordrsilva/igor_silva_data_driven_apps_tp3)
+cd igor_silva_data_driven_apps_tp3
 ```
 
 ### 3. Criar e Ativar um Ambiente Virtual
